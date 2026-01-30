@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- SIDEBAR -->
+<aside>
+    <h2>🎓 Dashboard</h2>
+    <a class="active">Overview</a>
+    <a>Courses</a>
+    <a>Attendance</a>
+    <a>Results</a>
+    <a>Settings</a>
+</aside>
+
+<!-- MAIN -->
+<main>
+
+    <div class="topbar">
+        <h1>Sona College of Technology 👋</h1>
+        <div class="toggle">Student Panel</div>
+    </div>
+
+    <!-- STATS -->
+    <div class="cards">
+        <div class="card">
+            <h3>Courses</h3>
+            <p>6 Enrolled</p>
+        </div>
+        <div class="card">
+            <h3>Attendance</h3>
+            <div class="progress">
+                <span style="width:82%"></span>
+            </div>
+            <small>82%</small>
+        </div>
+        <div class="card">
+            <h3>CGPA</h3>
+            <p>8.6</p>
+        </div>
+        <div class="card">
+            <h3>Notifications</h3>
+            <p>3 New</p>
+        </div>
+    </div>
+
+    <!-- DETAILS -->
+    <div class="grid">
+
+        <div class="section">
+            <h3>My Courses</h3>
+            <table>
+                <tr>
+                    <th>Course</th>
+                    <th>Faculty</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Data Structures</td>
+                    <td>Dr. Mohammed Ali A</td>
+                    <td>Active</td>
+                </tr>
+                <tr>
+                    <td>Web Development</td>
+                    <td>Ms. Clark</td>
+                    <td>Active</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3>Notifications</h3>
+            <div class="notice">Assignment due tomorrow</div>
+            <div class="notice">Workshop on AI this Friday</div>
+            <div class="notice">Attendance below 85%</div>
+
+            <label>Quick Action</label>
+            <select>
+                <option>View Profile</option>
+                <option>Register Course</option>
+                <option>Download Hall Ticket</option>
+            </select>
+        </div>
+
+    </div>
+
+</main>
+
+</div>
+
+</body>
+</html>
